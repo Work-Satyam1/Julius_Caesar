@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Julius Caesar — Rise of a Legend</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0b0b0f;
+    color:#e5e5e5;
+    overflow-x:hidden;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.9)),
+        url("images/Gaius Julius Caesar.jpeg") center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-family:'Cinzel',serif;
+    font-size:70px;
+    letter-spacing:3px;
+    color:#d4af37;
+    text-shadow:0 0 30px rgba(212,175,55,0.6);
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+    color:#ccc;
+}
+
+/* SECTION */
+
+section{
+    padding:80px 8%;
+    position:relative;
+}
+
+h2{
+    font-family:'Cinzel',serif;
+    font-size:36px;
+    color:#d4af37;
+    margin-bottom:30px;
+}
+
+/* GLASS CARDS */
+
+.card{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.02);
+    box-shadow:0 0 25px rgba(212,175,55,0.3);
+}
+
+/* GRID */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+/* STORY SECTION IMAGE SIDE */
+
+.story{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.story img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 0 30px rgba(0,0,0,0.7);
+}
+
+/* PARALLAX */
+
+.parallax{
+    height:60vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.85)),
+        url("images/Troops.jpeg") center/cover fixed;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.parallax h2{
+    font-size:40px;
+}
+
+/* QUOTES */
+
+.quote{
+    font-style:italic;
+    color:#ddd;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#050505;
+    border-top:1px solid #222;
+    color:#777;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+    .hero h1{font-size:40px;}
+    .story{grid-template-columns:1fr;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<div class="hero">
+    <div>
+        <h1>JULIUS CAESAR</h1>
+        <p>The Man Who Refused to Accept Limits</p>
+    </div>
+</div>
+
+
+<!-- MOTIVATION STORY -->
+
+<section>
+
+<div class="story">
+
+<div>
+<h2>The Rise From Danger</h2>
+
+<p>
+Julius Caesar was not born powerful. His family had status but little influence.
+When political enemies targeted him, he was forced to flee Rome — hunted by those in power.
+</p>
+
+<br>
+
+<p>
+During his journey, pirates kidnapped him. Instead of begging for life, he laughed at them,
+demanded they increase his ransom because he was worth more.
+After his release, he returned with ships and crucified them.
+</p>
+
+<br>
+
+<p style="color:#d4af37;">
+Lesson: Confidence is power before success exists.
+</p>
+
+</div>
+
+<img src="images/Ave Caesar! , Mariusz Kozik (1).jpeg">
+
+</div>
+
+</section>
+
+
+
+<!-- FACTS -->
+
+<section>
+
+<h2>Legendary Facts</h2>
+
+<div class="grid">
+
+<div class="card">
+Caesar conquered Gaul (modern France), expanding Rome massively and gaining unmatched military loyalty.
+</div>
+
+<div class="card">
+He crossed the Rubicon River knowing it meant civil war. His words: <br><br>
+<span class="quote">“The die is cast.”</span>
+</div>
+
+<div class="card">
+He reformed Rome’s calendar — the basis of today’s modern calendar system.
+</div>
+
+<div class="card">
+Despite becoming dictator, he forgave many enemies — showing strategic mercy.
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- PARALLAX QUOTE -->
+
+<div class="parallax">
+    <div>
+        <h2>"Veni, Vidi, Vici"</h2>
+        <p>I Came. I Saw. I Conquered.</p>
+    </div>
+</div>
+
+
+
+<!-- STRATEGY STORY -->
+
+<section>
+
+<div class="story">
+
+<img src="images/Julius Caesar (1).jpeg">
+
+<div>
+
+<h2>The Bold Decision That Changed History</h2>
+
+<p>
+Rome ordered Caesar to give up his army. Obeying meant losing everything —
+power, protection, and possibly his life.
+</p>
+
+<br>
+
+<p>
+So he made the decision leaders fear most.
+He crossed the Rubicon River with his army.
+</p>
+
+<br>
+
+<p>
+That single step changed world history forever.
+</p>
+
+<br>
+
+<p style="color:#d4af37;">
+Lesson: Greatness requires risking comfort.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- QUOTES -->
+
+<section>
+
+<h2>Powerful Words</h2>
+
+<div class="grid">
+
+<div class="card">
+“Cowards die many times before their deaths; the valiant never taste death but once.”
+</div>
+
+<div class="card">
+“Experience is the teacher of all things.”
+</div>
+
+<div class="card">
+“In the end, it is impossible not to become what others believe you are.”
+</div>
+
+<div class="card">
+“Fortune favors the bold.”
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- FINAL STORY -->
+
+<section>
+
+<div class="story">
+
+<div>
+
+<h2>Legacy Beyond Death</h2>
+
+<p>
+Caesar was assassinated by senators he trusted.
+But death did not end his influence.
+</p>
+
+<br>
+
+<p>
+His adopted son Augustus became Rome’s first emperor.
+The Roman Empire rose from Caesar’s legacy.
+</p>
+
+<br>
+
+<p>
+Even today, the word “Caesar” became a title — Kaiser, Tsar.
+</p>
+
+<br>
+
+<p style="color:#d4af37;">
+Lesson: True leaders build things that outlive them.
+</p>
+
+</div>
+
+<img src="images/ART (1).jpeg">
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+Built on Courage • Strategy • Vision <br>
+Legacy of Julius Caesar
+
+</footer>
+
+
+</body>
+</html>
